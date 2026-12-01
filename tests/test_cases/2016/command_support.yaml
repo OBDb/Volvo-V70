@@ -382,6 +382,8 @@ unsupported_commands_by_ecu:
   - 7E0.7E8.22F6A4
   - 7E0.7E8.22F6A5
   "7E1":
+  - 7E1.7E9.010C
+  - 7E1.7E9.0131
   - 7E1.7E9.221E14
   - 7E1.7E9.221E16
   - 7E1.7E9.221E19
